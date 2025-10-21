@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maulidya</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fff;
+      color: #21243D;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 100px;
+      background-color: #fff;
+    }
+
+    header nav a {
+      text-decoration: none;
+      color: #000;
+      margin-left: 30px;
+      font-weight: bold;
+    }
+
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 80px 100px;
+    }
+
+    .hero-text {
+      max-width: 60%;
+    }
+
+    .hero-text h1 {
+      font-size: 42px;
+      font-weight: bold;
+      line-height: 1.3;
+      color: #21243D;
+      margin-bottom: 20px;
+    }
+
+    .hero-text p {
+      font-size: 16px;
+      color: #555;
+      margin-bottom: 20px;
+    }
+
+    .hero-text button {
+      background-color: #c8295c;
+      color: #fff;
+      border: none;
+      padding: 10px 20px;
+      font-size: 16px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .hero-image {
+      width: 250px;
+      height: 250px;
+      border-radius: 50%;
+      overflow: hidden;
+      background-color: #f5f5f5;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .hero-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* Bagian Recent Posts */
+    .recent-posts {
+      background-color: #cf1069;
+      color: #fff;
+      padding: 50px 100px;
+      border-radius: 15px;
+      margin: 50px;
+    }
+
+    .recent-posts h2 {
+      margin-bottom: 20px;
+    }
+
+    .posts {
+      display: flex;
+      gap: 20px;
+    }
+
+    .post {
+      background-color: #fff;
+      color: #000;
+      padding: 20px;
+      border-radius: 10px;
+      flex: 1;
+    }
+
+    .post h3 {
+      margin-bottom: 10px;
+    }
+
+    .post p {
+      color: #555;
+    }
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <h3>Home</h3>
+    <nav>
+      <a href="#">Works</a>
+      <a href="#">Blog</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Hi, saya Maulidya, Mahasiswa Informatika</h1>
+      <p>Hobi saya adalah membaca novel. Dan saya bercita-cita menjadi pengusaha. Saya mahasiswa di universitas harkat negeri, prodi saya D4 Teknik Informatika.</p>
+      <button>Download Resume</button>
+    </div>
+    <div class="hero-image">
+      <img src="Maulidya.jpg" alt="Foto Maulidya">
+    </div>
+  </section>
+
+ <section class="recent-posts">
+  <h2>Recent posts</h2>
+  <div class="posts">
+    <div class="post">
+      <h3>Making a design system from scratch</h3>
+      <p>12 Feb 2020 | Design, Pattern</p>
+      <p>Saya membangun sistem desain dari awal untuk memastikan konsistensi tampilan dan kemudahan pengembangan di setiap proyek.</p>
+    </div>
+    <div class="post">
+      <h3>Creating pixel perfect icons in Figma</h3>
+      <p>12 Feb 2020 | Figma, Icon Design</p>
+      <p>Mendesain ikon presisi tinggi di Figma dengan teknik grid dan alignment agar hasilnya tampak bersih dan profesional di semua ukuran.</p>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
